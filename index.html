@@ -47,7 +47,7 @@ form{margin-top:18px;text-align:left}label{display:block;font-size:16px;color:va
 <script>
 (()=>{
 'use strict';
-const DATOS='arbol-0449db0ce4c0.bin',FOTOS={},GUARDA='arbol.llave',L=22;
+const DATOS='arbol-679bb2cf6c26.bin',FOTOS={},GUARDA='arbol.llave',L=22;
 const $=i=>document.getElementById(i),di=(t,f)=>{document.body.className='';$('e').textContent=t;if(f){$('f').hidden=false}};
 const deLlave=t=>{const m=String(t||'').match(/(?:^|#)([\w-]{22})(?=$|[\/?&#])/);return m?m[1]:''};
 const lee=()=>{try{return localStorage.getItem(GUARDA)||''}catch(e){return''}},guarda=k=>{try{localStorage.setItem(GUARDA,k)}catch(e){}};
